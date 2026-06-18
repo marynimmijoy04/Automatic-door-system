@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "Mary Nimmi Joy",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 48.6, "left": 133.8, "attrs": {} },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir1", "top": -130.4, "left": 2.22, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": -155.6, "left": 480, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -188.57, "left": 131.2, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -126.1, "left": -105.8, "attrs": {} }
+  ],
+  "connections": [
+    [ "pir1:VCC", "uno:5V", "red", [ "v326.4", "h259.2" ] ],
+    [ "pir1:OUT", "uno:2", "green", [ "v76.8", "h326.26" ] ],
+    [ "pir1:GND", "uno:GND.1", "black", [ "v67.2", "h191.74" ] ],
+    [ "servo1:V+", "uno:5V", "green", [ "h-19.2", "v393.7", "h-163.2" ] ],
+    [ "servo1:GND", "uno:GND.1", "black", [ "h-28.8", "v115.2", "h-201.6" ] ],
+    [ "servo1:PWM", "uno:9", "green", [ "h0", "v105.8", "h-182.4" ] ],
+    [ "lcd1:VSS", "uno:GND.1", "green", [ "v67.2", "h76.8" ] ],
+    [ "lcd1:VDD", "uno:5V", "green", [ "v76.8", "h-57.5", "v249.6", "h172.8" ] ],
+    [ "lcd1:V0", "pot1:SIG", "green", [ "v57.6", "h-249.9" ] ],
+    [ "lcd1:RS", "uno:12", "green", [ "v48", "h77.1" ] ],
+    [ "lcd1:RW", "uno:GND.1", "green", [ "v28.8", "h38.3" ] ],
+    [ "lcd1:E", "uno:11", "green", [ "v38.4", "h57.6" ] ],
+    [ "lcd1:D4", "uno:5", "green", [ "v28.8", "h86.4" ] ],
+    [ "lcd1:D5", "uno:4", "green", [ "v19.2", "h76.9" ] ],
+    [ "lcd1:D6", "uno:3", "green", [ "v9.6", "h77" ] ],
+    [ "lcd1:D7", "uno:6", "green", [ "v38.4", "h38.7" ] ],
+    [ "lcd1:A", "uno:5V", "green", [ "v48", "h153.5", "v297.6", "h-144" ] ],
+    [ "lcd1:K", "uno:GND.1", "green", [ "v57.6", "h-48" ] ],
+    [ "pot1:GND", "uno:5V", "black", [ "v336", "h364.8" ] ],
+    [ "pot1:VCC", "uno:GND.2", "red", [ "v326.4", "h354.4" ] ]
+  ],
+  "dependencies": {}
+}
